@@ -83,4 +83,4 @@ pytest app/tests/ -v
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-Developed by **Edward** - [Your LinkedIn](https://linkedin.com/in/your-profile)
+Developed by **Edward** - [Your LinkedIn](https://www.linkedin.com/in/jesus-eduardo-castillo?utm_source=share_via&utm_content=profile&utm_medium=member_android)
